@@ -28,9 +28,9 @@ const DisplayPackingList = () => {
   const itemsPerPage = 30;
 
   const { generateExcelFile, shareExcelFile } = useExcelExporter();
-  const selectedClient = useSelector((state) => state.clientData.selectedClient);
-  const client = selectedClient.client_name;
-  const marka = selectedClient.marka;
+  const selectedClient = useSelector((state) => state?.clientData?.selectedClient);
+  const client = selectedClient?.client_name;
+  const marka = selectedClient?.marka;
 
   const headers = [
     { label: "Sr. No.", key: "sr_no", width: 60 },
